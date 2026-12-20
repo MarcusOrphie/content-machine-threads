@@ -465,6 +465,10 @@ def cmd_trends(keywords, search_type="TOP", per=8):
 
 
 def main():
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
     args = sys.argv[1:]
     if not args:
         print(__doc__)
